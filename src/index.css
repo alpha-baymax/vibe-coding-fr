@@ -34,6 +34,7 @@ body {
 }
 
 .hero,
+.section,
 .projects {
   width: min(100%, 860px);
   margin-inline: auto;
@@ -41,6 +42,14 @@ body {
 
 #root {
   width: 100%;
+}
+
+.hero__eyebrow {
+  margin: 0 0 14px;
+  color: #17664e;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
 }
 
 .hero__name {
@@ -51,10 +60,44 @@ body {
 }
 
 .hero__intro {
-  margin: 24px 0 36px;
+  margin: 24px 0 28px;
   color: #626c65;
   font-size: 19px;
   line-height: 1.8;
+}
+
+.hero__focus {
+  margin: 0 0 32px;
+  padding: 20px 22px;
+  border: 1px solid #d5dcd3;
+  border-radius: 16px;
+  background: #fffdf8;
+}
+
+.hero__focus-title {
+  margin: 0 0 12px;
+  color: #626c65;
+  font-size: 14px;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+}
+
+.focus-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.focus-list__item {
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #eaf0e6;
+  color: #2c3a33;
+  font-size: 14px;
+  line-height: 1.6;
 }
 
 .hero__action {
@@ -80,15 +123,66 @@ body {
   outline-offset: 3px;
 }
 
+.section,
 .projects {
   padding-top: 40px;
   border-top: 1px solid #d5dcd3;
   scroll-margin-top: 32px;
 }
 
+.section__title,
 .projects__title {
   margin: 0 0 20px;
   font-size: 18px;
+}
+
+.timeline {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.timeline__item {
+  display: grid;
+  grid-template-columns: 150px minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 0;
+  border-top: 1px solid #e3e8df;
+}
+
+.timeline__item:first-child {
+  padding-top: 4px;
+  border-top: none;
+}
+
+.timeline__period {
+  margin: 0;
+  padding-top: 3px;
+  color: #17664e;
+  font-size: 14px;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.02em;
+}
+
+.timeline__title {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 600;
+  line-height: 1.5;
+}
+
+.timeline__role {
+  margin-left: 10px;
+  color: #626c65;
+  font-size: 15px;
+  font-weight: 400;
+}
+
+.timeline__detail {
+  margin: 8px 0 0;
+  color: #626c65;
+  font-size: 16px;
+  line-height: 1.8;
 }
 
 .projects__list {
@@ -125,5 +219,23 @@ body {
 
   .project-card {
     padding: 24px;
+  }
+
+  .hero__focus {
+    padding: 18px;
+  }
+
+  .timeline__item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+
+  .timeline__period {
+    padding-top: 0;
+  }
+
+  .timeline__role {
+    display: block;
+    margin-left: 0;
   }
 }
